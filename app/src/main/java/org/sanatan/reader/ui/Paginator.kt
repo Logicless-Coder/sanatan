@@ -18,14 +18,21 @@ fun paginate(
     density: Density,
     widthPx: Int,
     heightPx: Int,
+    wide: Boolean = false,
 ): List<IntRange> {
     if (verses.isEmpty() || widthPx <= 0 || heightPx <= 0) return listOf(0 until verses.size.coerceAtLeast(1))
     val c = Constraints(maxWidth = widthPx)
     fun h(text: String, style: TextStyle): Int = measurer.measure(text, style, constraints = c).size.height
     with(density) {
         val tagH = h("ENGLISH", st.tag)
+        val gapPx = BlockSpacing.columnGap.roundToPx()
+        val half = Constraints(maxWidth = ((widthPx - gapPx) / 2).coerceAtLeast(1))
+        fun hh(text: String, style: TextStyle): Int = measurer.measure(text, style, constraints = half).size.height
+
         fun blockHeight(fv: FlatVerse, header: Boolean): Int {
             val v = fv.verse
+            val side = wide && st.hasTranslation(fv)
+            val m: (String, TextStyle) -> Int = if (side) ::hh else ::h
             var total = (BlockSpacing.blockVertical * 2).roundToPx()
             if (header) {
                 total += (BlockSpacing.headerTop + BlockSpacing.headerBottom).roundToPx()
@@ -33,11 +40,15 @@ fun paginate(
                 total += h(fv.chapter.title, st.chapterTitle)
                 fv.chapter.titleEn?.let { total += h(it, st.chapterTitleEn) }
             }
-            if (st.showNumbers) total += h(v.id, st.label) + BlockSpacing.afterLabel.roundToPx()
-            v.speaker?.let { total += h(it, st.speaker) + BlockSpacing.afterSpeaker.roundToPx() }
-            total += h(fv.saMarked, st.sa)
-            if (st.showEn && v.en != null) total += (BlockSpacing.beforeTranslation + BlockSpacing.translationTag).roundToPx() + tagH + h(v.en, st.en)
-            if (st.showHi && v.hi != null) total += (BlockSpacing.beforeTranslation + BlockSpacing.translationTag).roundToPx() + tagH + h(v.hi, st.hi)
+            var sa = 0
+            if (st.showNumbers) sa += m(v.id, st.label) + BlockSpacing.afterLabel.roundToPx()
+            v.speaker?.let { sa += m(it, st.speaker) + BlockSpacing.afterSpeaker.roundToPx() }
+            sa += m(fv.saMarked, st.sa)
+            var tr = 0
+            val trGap = (BlockSpacing.beforeTranslation + BlockSpacing.translationTag).roundToPx()
+            if (st.showEn && v.en != null) tr += trGap + tagH + m(v.en, st.en)
+            if (st.showHi && v.hi != null) tr += trGap + tagH + m(v.hi, st.hi)
+            total += if (side) maxOf(sa, tr - BlockSpacing.beforeTranslation.roundToPx()) else sa + tr
             if (fv.lastInChapter) fv.chapter.colophon?.let { total += BlockSpacing.beforeColophon.roundToPx() + h(it, st.colophon) }
             return total
         }

@@ -13,8 +13,8 @@ android {
         applicationId = "org.sanatan.reader"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
     }
 
     signingConfigs {
@@ -45,7 +45,16 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true }
+
+    // Scripture texts live once, in the repo's top-level data/ folder, and are copied into the app's assets.
+    sourceSets["main"].assets.srcDir(layout.buildDirectory.dir("generated/textsAssets"))
 }
+
+val copyTexts by tasks.registering(Copy::class) {
+    from(rootProject.layout.projectDirectory.dir("data")) { include("*.json") }
+    into(layout.buildDirectory.dir("generated/textsAssets/texts"))
+}
+tasks.named("preBuild") { dependsOn(copyTexts) }
 
 kotlin {
     compilerOptions {

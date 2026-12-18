@@ -1,6 +1,9 @@
 package org.sanatan.reader.ui
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.width
+import androidx.compose.ui.Alignment
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -71,6 +74,7 @@ object BlockSpacing {
     val beforeTranslation: Dp = 12.dp
     val translationTag: Dp = 2.dp
     val beforeColophon: Dp = 28.dp
+    val columnGap: Dp = 28.dp
 }
 
 @Composable
@@ -82,38 +86,64 @@ fun ChapterHeader(ch: Chapter, st: ReaderStyles) {
     }
 }
 
+/** True when this verse has a translation that the reader has turned on. */
+fun ReaderStyles.hasTranslation(fv: FlatVerse) = (showEn && fv.verse.en != null) || (showHi && fv.verse.hi != null)
+
+/**
+ * One verse. With [wide] (landscape or tablet) and a translation turned on,
+ * the Sanskrit and the translation sit side by side instead of stacked.
+ */
 @Composable
-fun VerseBlock(fv: FlatVerse, st: ReaderStyles, showHeader: Boolean = true, modifier: Modifier = Modifier) {
-    val v = fv.verse
-    val sa = remember(v) { fv.saMarked }
+fun VerseBlock(fv: FlatVerse, st: ReaderStyles, showHeader: Boolean = true, wide: Boolean = false, modifier: Modifier = Modifier) {
+    val sideBySide = wide && st.hasTranslation(fv)
     Column(modifier.fillMaxWidth().padding(vertical = BlockSpacing.blockVertical)) {
         if (showHeader && fv.firstInChapter) ChapterHeader(fv.chapter, st)
-        if (st.showNumbers) {
-            Text(v.id, style = st.label, modifier = Modifier.fillMaxWidth())
-            Spacer(Modifier.height(BlockSpacing.afterLabel))
-        }
-        v.speaker?.let {
-            Text(it, style = st.speaker, modifier = Modifier.fillMaxWidth())
-            Spacer(Modifier.height(BlockSpacing.afterSpeaker))
-        }
-        Text(sa, style = st.sa, modifier = Modifier.fillMaxWidth())
-        if (st.showEn && v.en != null) {
-            Spacer(Modifier.height(BlockSpacing.beforeTranslation))
-            Text("ENGLISH", style = st.tag)
-            Spacer(Modifier.height(BlockSpacing.translationTag))
-            Text(v.en, style = st.en, modifier = Modifier.fillMaxWidth())
-        }
-        if (st.showHi && v.hi != null) {
-            Spacer(Modifier.height(BlockSpacing.beforeTranslation))
-            Text("हिन्दी", style = st.tag)
-            Spacer(Modifier.height(BlockSpacing.translationTag))
-            Text(v.hi, style = st.hi, modifier = Modifier.fillMaxWidth())
+        if (sideBySide) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) { SanskritPart(fv, st) }
+                Spacer(Modifier.width(BlockSpacing.columnGap))
+                Column(Modifier.weight(1f)) { TranslationPart(fv, st, leadingSpace = false) }
+            }
+        } else {
+            SanskritPart(fv, st)
+            TranslationPart(fv, st, leadingSpace = true)
         }
         if (fv.lastInChapter) fv.chapter.colophon?.let {
             Spacer(Modifier.height(BlockSpacing.beforeColophon))
             Text(it, style = st.colophon, modifier = Modifier.fillMaxWidth())
         }
     }
+}
+
+@Composable
+private fun SanskritPart(fv: FlatVerse, st: ReaderStyles) {
+    val v = fv.verse
+    val sa = remember(v) { fv.saMarked }
+    if (st.showNumbers) {
+        Text(v.id, style = st.label, modifier = Modifier.fillMaxWidth())
+        Spacer(Modifier.height(BlockSpacing.afterLabel))
+    }
+    v.speaker?.let {
+        Text(it, style = st.speaker, modifier = Modifier.fillMaxWidth())
+        Spacer(Modifier.height(BlockSpacing.afterSpeaker))
+    }
+    Text(sa, style = st.sa, modifier = Modifier.fillMaxWidth())
+}
+
+@Composable
+private fun TranslationPart(fv: FlatVerse, st: ReaderStyles, leadingSpace: Boolean) {
+    val v = fv.verse
+    var first = true
+    @Composable
+    fun one(tag: String, text: String, style: androidx.compose.ui.text.TextStyle) {
+        if (!first || leadingSpace) Spacer(Modifier.height(BlockSpacing.beforeTranslation))
+        first = false
+        Text(tag, style = st.tag)
+        Spacer(Modifier.height(BlockSpacing.translationTag))
+        Text(text, style = style, modifier = Modifier.fillMaxWidth())
+    }
+    if (st.showEn && v.en != null) one("ENGLISH", v.en, st.en)
+    if (st.showHi && v.hi != null) one("हिन्दी", v.hi, st.hi)
 }
 
 @Composable

@@ -20,7 +20,7 @@ The first text is the **Bhagavad Gita** (all 18 chapters, 700 verses). The Sansk
 
 ## Adding a text
 
-Drop a JSON file into `app/src/main/assets/texts/`. Shape:
+Drop a JSON file into the top-level `data/` folder; the build copies every `data/*.json` into the app. Shape:
 
 ```json
 {

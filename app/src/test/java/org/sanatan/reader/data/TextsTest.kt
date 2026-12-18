@@ -9,7 +9,7 @@ import java.io.File
 /** Checks every bundled text parses and is shaped the way the reader expects. */
 class TextsTest {
     private val json = Json { ignoreUnknownKeys = true }
-    private val dir = File("src/main/assets/texts")
+    private val dir = File("../data")
 
     @Test fun allTextsParse() {
         val files = dir.listFiles { f -> f.extension == "json" }.orEmpty()

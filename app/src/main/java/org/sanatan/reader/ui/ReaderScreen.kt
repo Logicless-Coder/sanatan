@@ -7,6 +7,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -49,6 +52,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
@@ -77,6 +81,10 @@ import org.sanatan.reader.data.flatten
 private data class Jump(val index: Int, val nonce: Long = System.nanoTime())
 
 private val MaxTextWidth = 760.dp
+private val MaxWideTextWidth = 1100.dp
+
+/** Landscape phones and tablets: wide enough to put Sanskrit and translation side by side. */
+private fun isWide(w: androidx.compose.ui.unit.Dp, h: androidx.compose.ui.unit.Dp) = w > h && w >= 560.dp
 private val SidePadding = 20.dp
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -102,7 +110,7 @@ fun ReaderScreen(app: AppDeps, id: String, onBack: () -> Unit) {
     // Only offer a translation when this text actually has one.
     val hasEn = remember(flat) { flat.any { it.verse.en != null } }
     val hasHi = remember(flat) { flat.any { it.verse.hi != null } }
-    var current by remember { mutableIntStateOf(start) }
+    var current by rememberSaveable { mutableIntStateOf(start) }
     var jump by remember { mutableStateOf<Jump?>(null) }
     var chrome by remember { mutableStateOf(true) }
     var showSettings by remember { mutableStateOf(false) }
@@ -132,7 +140,7 @@ fun ReaderScreen(app: AppDeps, id: String, onBack: () -> Unit) {
         Modifier.fillMaxSize().background(c.background)
             .pointerInput(Unit) { detectTapGestures(onTap = { chrome = !chrome }) }
     ) {
-        val contentModifier = Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding()
+        val contentModifier = Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing)
         when (settings.mode) {
             ReadingMode.Scroll -> ScrollMode(flat, styles, settings, current, jump, contentModifier, chrome) { current = it }
             ReadingMode.Pages -> PagesMode(flat, styles, settings, current, jump, contentModifier) { current = it }
@@ -193,8 +201,8 @@ private fun TranslationToggle(label: String, on: Boolean, onClick: () -> Unit) {
 }
 
 /** Centers the text column at the chosen width. */
-private fun Modifier.textColumn(s: ReaderSettings) =
-    this.fillMaxWidth(s.textWidth).widthIn(max = MaxTextWidth).padding(horizontal = SidePadding)
+private fun Modifier.textColumn(s: ReaderSettings, wide: Boolean = false) =
+    this.fillMaxWidth(s.textWidth).widthIn(max = if (wide) MaxWideTextWidth else MaxTextWidth).padding(horizontal = SidePadding)
 
 @Composable
 private fun ScrollMode(
@@ -204,11 +212,14 @@ private fun ScrollMode(
     val state = rememberLazyListState(initialFirstVisibleItemIndex = current)
     LaunchedEffect(jump) { jump?.let { state.scrollToItem(it.index) } }
     LaunchedEffect(state) { snapshotFlow { state.firstVisibleItemIndex }.collect(onCurrent) }
-    LazyColumn(state = state, modifier = modifier, contentPadding = PaddingValues(top = 56.dp, bottom = 96.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        itemsIndexed(flat, key = { _, v -> v.index }) { _, v ->
-            Column(Modifier.textColumn(s)) {
-                VerseBlock(v, st)
-                if (v.index < flat.lastIndex && !flat[v.index + 1].firstInChapter) VerseDivider(st)
+    BoxWithConstraints(modifier) {
+        val wide = isWide(maxWidth, maxHeight)
+        LazyColumn(state = state, modifier = Modifier.fillMaxSize(), contentPadding = PaddingValues(top = 56.dp, bottom = 96.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            itemsIndexed(flat, key = { _, v -> v.index }) { _, v ->
+                Column(Modifier.textColumn(s, wide)) {
+                    VerseBlock(v, st, wide = wide)
+                    if (v.index < flat.lastIndex && !flat[v.index + 1].firstInChapter) VerseDivider(st)
+                }
             }
         }
     }
@@ -222,15 +233,17 @@ private fun PagesMode(
     val measurer = rememberTextMeasurer(cacheSize = 0)
     val density = LocalDensity.current
     BoxWithConstraints(modifier) {
-        val pagePadTop = 56.dp
-        val pagePadBottom = 64.dp
-        val colWidth = minOf(maxWidth * s.textWidth, MaxTextWidth) - SidePadding * 2
+        val wide = isWide(maxWidth, maxHeight)
+        // Landscape has little height, so the page uses it all; the top bar overlays until tapped away.
+        val pagePadTop = if (wide) 12.dp else 56.dp
+        val pagePadBottom = if (wide) 36.dp else 64.dp
+        val colWidth = minOf(maxWidth * s.textWidth, if (wide) MaxWideTextWidth else MaxTextWidth) - SidePadding * 2
         val widthPx = with(density) { colWidth.roundToPx() }
         val heightPx = with(density) { (maxHeight - pagePadTop - pagePadBottom).roundToPx() }
         // Measuring 700 verses takes a moment, so it runs off the main thread.
-        val computed by produceState<List<IntRange>?>(null, flat, st, widthPx, heightPx) {
+        val computed by produceState<List<IntRange>?>(null, flat, st, widthPx, heightPx, wide) {
             value = null
-            value = withContext(Dispatchers.Default) { paginate(flat, st, measurer, density, widthPx, heightPx) }
+            value = withContext(Dispatchers.Default) { paginate(flat, st, measurer, density, widthPx, heightPx, wide) }
         }
         val pages = computed ?: return@BoxWithConstraints
         fun pageOf(i: Int) = pages.indexOfFirst { i in it }.coerceAtLeast(0)
@@ -242,18 +255,18 @@ private fun PagesMode(
                 val range = pages[p]
                 Box(Modifier.fillMaxSize()) {
                     Column(
-                        Modifier.align(Alignment.TopCenter).padding(top = pagePadTop, bottom = pagePadBottom).textColumn(s)
+                        Modifier.align(Alignment.TopCenter).padding(top = pagePadTop, bottom = pagePadBottom).textColumn(s, wide)
                             .verticalScroll(rememberScrollState()),
                     ) {
                         for (i in range) {
-                            VerseBlock(flat[i], st)
+                            VerseBlock(flat[i], st, wide = wide)
                             if (i != range.last) VerseDivider(st)
                         }
                     }
                     Text(
                         "${p + 1} / ${pages.size}",
                         style = st.chapterNo,
-                        modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 20.dp),
+                        modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = if (wide) 10.dp else 20.dp),
                     )
                 }
             }
@@ -271,14 +284,16 @@ private fun VerseMode(
     LaunchedEffect(pager) { snapshotFlow { pager.currentPage }.collect(onCurrent) }
     HorizontalPager(pager, modifier, beyondViewportPageCount = 1) { i ->
         BoxWithConstraints(Modifier.fillMaxSize()) {
-            val minH = maxHeight
+            val wide = isWide(maxWidth, maxHeight)
+            // The verse is centred in the whole screen and only scrolls when it truly doesn't fit.
+            // The top and bottom bars overlay it and hide with a tap.
             Column(
-                Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = minH)
-                    .padding(top = 56.dp, bottom = 80.dp),
+                Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = maxHeight)
+                    .padding(vertical = if (wide) 8.dp else 48.dp),
                 verticalArrangement = Arrangement.Center,
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Column(Modifier.textColumn(s)) { VerseBlock(flat[i], st) }
+                Column(Modifier.textColumn(s, wide)) { VerseBlock(flat[i], st, wide = wide) }
             }
         }
     }

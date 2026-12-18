@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, InnerClasses
+-keep,includedescriptorclasses class org.sanatan.reader.data.**$$serializer { *; }
+-keepclassmembers class org.sanatan.reader.data.** { *** Companion; }
+-keepclasseswithmembers class org.sanatan.reader.data.** { kotlinx.serialization.KSerializer serializer(...); }

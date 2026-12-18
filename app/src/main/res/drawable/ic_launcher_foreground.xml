@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A simple diya (lamp) mark on saffron background -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- flame -->
+    <path android:fillColor="#FFD27A"
+        android:pathData="M54,30 C60,40 62,46 54,56 C46,46 48,40 54,30 Z"/>
+    <path android:fillColor="#FFF3D6"
+        android:pathData="M54,40 C57,45 57,49 54,53 C51,49 51,45 54,40 Z"/>
+    <!-- lamp bowl -->
+    <path android:fillColor="#F5B041"
+        android:pathData="M32,60 L76,60 C74,72 66,78 54,78 C42,78 34,72 32,60 Z"/>
+    <path android:fillColor="#F5B041"
+        android:pathData="M46,78 L62,78 L60,82 L48,82 Z"/>
+</vector>

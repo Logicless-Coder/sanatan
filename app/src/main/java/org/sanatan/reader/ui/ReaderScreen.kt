@@ -99,6 +99,9 @@ fun ReaderScreen(app: AppDeps, id: String, onBack: () -> Unit) {
         return
     }
     val flat = remember(s) { s.flatten() }
+    // Only offer a translation when this text actually has one.
+    val hasEn = remember(flat) { flat.any { it.verse.en != null } }
+    val hasHi = remember(flat) { flat.any { it.verse.hi != null } }
     var current by remember { mutableIntStateOf(start) }
     var jump by remember { mutableStateOf<Jump?>(null) }
     var chrome by remember { mutableStateOf(true) }
@@ -147,8 +150,8 @@ fun ReaderScreen(app: AppDeps, id: String, onBack: () -> Unit) {
                     Text(s.title, fontFamily = NotoSerifDeva, fontSize = 16.sp, color = c.text, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Text("Chapter ${fv.chapter.number} · ${fv.verse.id}", style = MaterialTheme.typography.bodySmall, color = c.muted, maxLines = 1)
                 }
-                TranslationToggle("EN", settings.showEnglish) { updateSettings(settings.copy(showEnglish = !settings.showEnglish)) }
-                TranslationToggle("हि", settings.showHindi) { updateSettings(settings.copy(showHindi = !settings.showHindi)) }
+                if (hasEn) TranslationToggle("EN", settings.showEnglish) { updateSettings(settings.copy(showEnglish = !settings.showEnglish)) }
+                if (hasHi) TranslationToggle("हि", settings.showHindi) { updateSettings(settings.copy(showHindi = !settings.showHindi)) }
                 IconButton(onClick = { showChapters = true }) { Icon(Icons.AutoMirrored.Outlined.MenuBook, "Chapters", tint = c.text) }
                 IconButton(onClick = { showSettings = true }) { Icon(Icons.Outlined.TextFields, "Reading settings", tint = c.text) }
             }
@@ -167,7 +170,7 @@ fun ReaderScreen(app: AppDeps, id: String, onBack: () -> Unit) {
     }
 
     if (showSettings) {
-        ReaderSettingsSheet(settings, onChange = ::updateSettings, onDismiss = { showSettings = false })
+        ReaderSettingsSheet(settings, hasEn, hasHi, onChange = ::updateSettings, onDismiss = { showSettings = false })
     }
     if (showChapters) {
         ChapterSheet(s, flat, current, onPick = { idx -> current = idx; jump = Jump(idx); showChapters = false }, onDismiss = { showChapters = false })

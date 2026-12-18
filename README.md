@@ -11,6 +11,7 @@ The first text is the **Bhagavad Gita** (all 18 chapters, 700 verses). The Sansk
 - Library of texts with reading progress and a "Continue reading" card
 - Three reading modes: one long scroll, book-style page swiping, and one verse at a time
 - English and Hindi translations that can be turned on and off from the reader's top bar
+  (a toggle only appears when the text has that translation)
 - Chapter list with verse shortcuts
 - Reading position saved automatically for each text
 - Reader settings: Light, Sepia, Dark and Black themes; four Devanagari fonts (Noto Serif,

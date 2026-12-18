@@ -49,7 +49,7 @@ import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ReaderSettingsSheet(s: ReaderSettings, onChange: (ReaderSettings) -> Unit, onDismiss: () -> Unit) {
+fun ReaderSettingsSheet(s: ReaderSettings, hasEn: Boolean, hasHi: Boolean, onChange: (ReaderSettings) -> Unit, onDismiss: () -> Unit) {
     val c = LocalReaderColors.current
     ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true), containerColor = c.surface) {
         Column(
@@ -105,8 +105,8 @@ fun ReaderSettingsSheet(s: ReaderSettings, onChange: (ReaderSettings) -> Unit, o
             LabeledSlider("Text width", "${(s.textWidth * 100).toInt()}%", s.textWidth, 0.6f..1f, 7) { onChange(s.copy(textWidth = it)) }
 
             HorizontalDivider(Modifier.padding(vertical = 8.dp), color = c.divider)
-            SwitchRow("Literal English translation", s.showEnglish) { onChange(s.copy(showEnglish = it)) }
-            SwitchRow("Hindi translation (हिन्दी)", s.showHindi) { onChange(s.copy(showHindi = it)) }
+            if (hasEn) SwitchRow("English translation", s.showEnglish) { onChange(s.copy(showEnglish = it)) }
+            if (hasHi) SwitchRow("Hindi translation (हिन्दी)", s.showHindi) { onChange(s.copy(showHindi = it)) }
             SwitchRow("Verse numbers", s.showVerseNumbers) { onChange(s.copy(showVerseNumbers = it)) }
 
             TextButton(onClick = { onChange(ReaderSettings(mode = s.mode, showEnglish = s.showEnglish, showHindi = s.showHindi)) }, modifier = Modifier.align(Alignment.End)) {

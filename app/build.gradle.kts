@@ -13,8 +13,8 @@ android {
         applicationId = "org.sanatan.reader"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "0.2.0"
+        versionCode = 3
+        versionName = "0.3.0"
     }
 
     signingConfigs {
@@ -45,6 +45,16 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true }
+    testOptions {
+        unitTests.isIncludeAndroidResources = true
+        unitTests.all {
+            it.systemProperty("robolectric.graphicsMode", "NATIVE")
+            it.systemProperty("robolectric.pixelCopyRenderMode", "hardware")
+            it.maxHeapSize = "3g"
+            // Screenshots are written only when asked for: ./gradlew testDebugUnitTest -Pscreenshots
+            it.systemProperty("sanatan.screenshots", if (project.hasProperty("screenshots")) layout.buildDirectory.dir("screenshots").get().asFile.path else "")
+        }
+    }
 
     // Scripture texts live once, in the repo's top-level data/ folder, and are copied into the app's assets.
     sourceSets["main"].assets.srcDir(layout.buildDirectory.dir("generated/textsAssets"))
@@ -78,4 +88,10 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
     debugImplementation("androidx.compose.ui:ui-tooling")
     testImplementation("junit:junit:4.13.2")
+    testImplementation(bom)
+    testImplementation("androidx.compose.ui:ui-test-junit4")
+    testImplementation("androidx.test.ext:junit:1.3.0")
+    testImplementation("androidx.test:core:1.7.0")
+    testImplementation("org.robolectric:robolectric:4.16")
+    debugImplementation("androidx.compose.ui:ui-test-manifest")
 }

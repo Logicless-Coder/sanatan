@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The letter sa, for sanatana, hanging from a headline that runs right across. Outline from Tiro Devanagari Sanskrit (OFL). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M0,32H108V37.16H0Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M52.38 76H51.7L39.53 61.15Q36.16 56.96 34.99 54.79Q33.82 52.62 33.82 51.11Q33.82 48.91 37.33 48.91Q38.36 48.91 40.18 49.05Q42 49.19 43.24 49.33Q43.58 47.61 43.69 45.37Q43.79 43.14 43.79 41.49Q43.79 39.97 43.76 38.98Q43.72 37.98 43.65 37.16H31.07L28.73 32.69V32H76.93L79.27 36.47V37.16H71.22L71.36 75.31H70.67L65.17 71.74L65.24 58.19Q62.42 59.22 59.33 59.22Q57.4 59.22 54.38 58.43Q51.35 57.64 47.43 54.48Q45.78 57.51 41.59 58.33L55.89 73.11ZM48.53 51.73Q49.36 52.21 50.91 52.73Q52.45 53.24 54.21 53.59Q55.96 53.93 57.54 53.93Q59.95 53.93 62.08 53.14Q64.21 52.35 65.31 51.39L65.45 37.16H49.22Q49.36 38.46 49.39 40.04Q49.43 41.62 49.43 42.24Q49.43 45.27 49.19 47.74Q48.95 50.22 48.53 51.73Z"/>
+</vector>

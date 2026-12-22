@@ -1,13 +1,14 @@
 package org.sanatan.reader.data
 
 import android.content.Context
+import java.util.concurrent.ConcurrentHashMap
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
 
 class ScriptureRepository(private val context: Context) {
     private val json = Json { ignoreUnknownKeys = true }
-    private val cache = HashMap<String, Scripture>()
+    private val cache = ConcurrentHashMap<String, Scripture>()
     private var summaries: List<ScriptureSummary>? = null
 
     suspend fun library(): List<ScriptureSummary> = withContext(Dispatchers.IO) {
@@ -21,10 +22,13 @@ class ScriptureRepository(private val context: Context) {
                     assetPath = path,
                     title = s.title,
                     titleEn = s.titleEn,
+                    category = s.category,
+                    cover = s.cover,
+                    order = s.order,
                     chapterCount = s.chapters.size,
                     verseCount = s.chapters.sumOf { it.verses.size },
                 )
-            }.also { summaries = it }
+            }.sortedBy { it.order }.also { summaries = it }
         }
     }
 

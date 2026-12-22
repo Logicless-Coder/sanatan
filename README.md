@@ -2,21 +2,26 @@
 
 An Android app for reading Hindu scriptures in the original Sanskrit.
 
-The first text is the **Bhagavad Gita** (all 18 chapters, 700 verses). The Sanskrit comes from
-[Sanskrit Wikisource](https://sa.wikisource.org/wiki/भगवद्गीता) and the English from Annie Besant's
-1922 translation (public domain, via English Wikisource). Hindi is not bundled yet.
+| Text | Verses | English |
+|---|---|---|
+| Bhagavad Gita | 700 | Annie Besant, 1922 |
+| Isha, Kena, Katha and Mundaka Upanishads | 18, 35, 120, 64 | Max Müller, *Sacred Books of the East* 1 and 15 |
+| Mandukya Upanishad | 12 | none (Müller did not translate it) |
+
+The Sanskrit comes from [Sanskrit Wikisource](https://sa.wikisource.org/). All translations are in the public
+domain. There is no Hindi yet, because no literal Hindi translation that is free to use has been found. Every source, and every
+correction made to it, is recorded in [docs/sources.md](docs/sources.md).
 
 ## Features
 
-- Library of texts with reading progress and a "Continue reading" card
-- Three reading modes: one long scroll, book-style page swiping, and one verse at a time
-- English and Hindi translations that can be turned on and off from the reader's top bar
-  (a toggle only appears when the text has that translation)
-- Chapter list with verse shortcuts
-- Reading position saved automatically for each text
-- Reader settings: Light, Sepia, Dark and Black themes; four Devanagari fonts (Noto Serif,
-  Tiro Devanagari Sanskrit, Noto Sans, Martel); font size, line height, letter spacing and text width
-- Works fully offline
+- Verses set by their metre: a half-verse per line when it fits, otherwise broken at the quarter
+- Three ways to read: one long scroll, book pages, and one verse at a time
+- English, and Roman letters (IAST) made from the Sanskrit, each turned on from the reader
+- In landscape the translation sits beside the Sanskrit
+- The place in each text is saved, and stays put when the text size, mode or orientation changes
+- Bookmarks, copy and share: press and hold a verse
+- Five themes, four Devanagari fonts, size, line height, word spacing, text width and alignment
+- Works fully offline and asks for no permissions
 
 ## Adding a text
 
@@ -25,6 +30,7 @@ Drop a JSON file into the top-level `data/` folder; the build copies every `data
 ```json
 {
   "id": "bhagavad-gita", "title": "श्रीमद्भगवद्गीता", "titleEn": "Bhagavad Gita",
+  "category": "From the Mahabharata", "cover": "...", "order": 1,
   "source": "...", "license": "...", "translationSource": {"en": "...", "hi": null},
   "chapters": [
     {"number": 1, "title": "अर्जुनविषादयोगः", "titleEn": "...", "colophon": "...",

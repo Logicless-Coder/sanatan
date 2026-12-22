@@ -12,7 +12,8 @@
   "700 verses in the standard numbering. Besant numbers chapter 13 with 35 verses (Arjuna's opening question as 13.1); that extra verse is not in the Wikisource text and is left out, so Besant 13.n+1 maps to 13.n here.",
   "Speaker lines for 5.2 and 15.1 are missing on Wikisource and were added from Besant's Sanskrit text.",
   "Besant renders 11.15-11.50 as blank verse, not prose.",
-  "English chapter titles are editorial."
+  "English chapter titles are editorial.",
+  "Checked against two other editions. Misprints corrected in 1.22, 2.6, 5.5, 5.8, 16.19 and 18.51."
  ],
  "chapters": [
   {
@@ -39,7 +40,7 @@
      "id": "1.3",
      "speaker": null,
      "sa": "पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम् ।\nव्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता",
-     "en": "\"Behold this mighty host of the sons of Pându, O teacher, arrayed by the son of Drupada, thy wise disciple.",
+     "en": "“Behold this mighty host of the sons of Pându, O teacher, arrayed by the son of Drupada, thy wise disciple.",
      "hi": null
     },
     {
@@ -102,7 +103,7 @@
      "id": "1.12",
      "speaker": null,
      "sa": "तस्य संजनयन्हर्षं कुरुवृद्धः पितामहः ।\nसिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान्",
-     "en": "To enhearten him, the Ancient of the Kurus, the Grandsire, the glorious, blew his conch, sounding on high a lion's roar.",
+     "en": "To enhearten him, the Ancient of the Kurus, the Grandsire, the glorious, blew his conch, sounding on high a lion’s roar.",
      "hi": null
     },
     {
@@ -165,13 +166,14 @@
      "id": "1.21",
      "speaker": "अर्जुन उवाच",
      "sa": "हृषीकेशं तदा वाक्यमिदमाह महीपते ।\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत",
-     "en": "And spake this word to Hrishîkesha, O Lord of Earth:  In the midst, between the two armies, stay my chariot, O Achyuta,",
-     "hi": null
+     "en": "And spake this word to Hrishîkesha, O Lord of Earth: In the midst, between the two armies, stay my chariot, O Achyuta,",
+     "hi": null,
+     "speakerLine": 1
     },
     {
      "id": "1.22",
      "speaker": null,
-     "sa": "यावदेतान्निरिक्षेऽहं योद्‌धुकामानवस्थितान् ।\nकैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे",
+     "sa": "यावदेतान्निरीक्षेऽहं योद्धुकामानवस्थितान् ।\nकैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे",
      "en": "That I may behold these standing, longing for battle, with whom I must strive in this outbreaking war,",
      "hi": null
     },
@@ -193,14 +195,14 @@
      "id": "1.25",
      "speaker": null,
      "sa": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ।\nउवाच पार्थ पश्यैतान्समवेतान्कुरूनिति",
-     "en": "Over against Bhîshma, Drona and all the rulers of the world, said: \"O Pârtha, behold these Kurus gathered together.\"",
+     "en": "Over against Bhîshma, Drona and all the rulers of the world, said: “O Pârtha, behold these Kurus gathered together.”",
      "hi": null
     },
     {
      "id": "1.26",
      "speaker": null,
      "sa": "तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् ।\nआचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा",
-     "en": "Then saw Pârtha standing there, uncles and grandfathers, teachers, mother's brothers, cousins, sons and grandsons, comrades,",
+     "en": "Then saw Pârtha standing there, uncles and grandfathers, teachers, mother’s brothers, cousins, sons and grandsons, comrades,",
      "hi": null
     },
     {
@@ -214,8 +216,9 @@
      "id": "1.28",
      "speaker": "अर्जुन उवाच",
      "sa": "कृपया परयाविष्टो विषीदन्निदमब्रवीत् ।\nदृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम्",
-     "en": "Deeply moved to pity, thus uttered in sadness:  Seeing these my kinsmen, O Krishna, arrayed, eager to fight,",
-     "hi": null
+     "en": "Deeply moved to pity, thus uttered in sadness: Seeing these my kinsmen, O Krishna, arrayed, eager to fight,",
+     "hi": null,
+     "speakerLine": 1
     },
     {
      "id": "1.29",
@@ -256,7 +259,7 @@
      "id": "1.34",
      "speaker": null,
      "sa": "आचार्याः पितरः पुत्रास्तथैव च पितामहाः ।\nमातुलाः श्वशुराः पौत्राः श्यालाः संबन्धिनस्तथा",
-     "en": "Teachers, fathers, sons, as well as grandfathers, mother's brothers, fathers-in-law, grandsons, brothers-in-law, and other relatives.",
+     "en": "Teachers, fathers, sons, as well as grandfathers, mother’s brothers, fathers-in-law, grandsons, brothers-in-law, and other relatives.",
      "hi": null
     },
     {
@@ -390,13 +393,13 @@
      "id": "2.5",
      "speaker": null,
      "sa": "गुरूनहत्वा हि महानुभावान् श्रेयो भोक्तुं भैक्ष्यमपीह लोके ।\nहत्वार्थकामांस्तु गुरूनिहैव भुञ्जीय भोगान् रुधिरप्रदिग्धान्",
-     "en": "Better in this world to eat even the beggar's crust than to slay these most noble Gurus. Slaying these Gurus, our well-wishers, I should taste of blood-besprinkled feasts.",
+     "en": "Better in this world to eat even the beggar’s crust than to slay these most noble Gurus. Slaying these Gurus, our well-wishers, I should taste of blood-besprinkled feasts.",
      "hi": null
     },
     {
      "id": "2.6",
      "speaker": null,
-     "sa": "न चैतद्विद्मः कतरन्नो गरीयो यद्वा जयेम यदि वा नो जयेयुः ।\nयानेव हत्वा न जिजीविषाम- स्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः",
+     "sa": "न चैतद्विद्मः कतरन्नो गरीयो यद्वा जयेम यदि वा नो जयेयुः ।\nयानेव हत्वा न जिजीविषामस्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः",
      "en": "Nor know I which for us be the better, that we conquer them or they conquer us—these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhritarâshtra.",
      "hi": null
     },
@@ -418,7 +421,7 @@
      "id": "2.9",
      "speaker": "सञ्जय उवाच",
      "sa": "एवमुक्त्वा हृषीकेशं गुडाकेशः परन्तप ।\nन योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह",
-     "en": "Gudâkesha, conqueror of his foes, having thus addressed Hrishîkesha and said to Govinda, \"I will not fight!\", became silent.",
+     "en": "Gudâkesha, conqueror of his foes, having thus addressed Hrishîkesha and said to Govinda, “I will not fight!”, became silent.",
      "hi": null
     },
     {
@@ -649,7 +652,7 @@
      "id": "2.42",
      "speaker": null,
      "sa": "यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः ।\nवेदवादरताः पार्थ नान्यदस्तीति वादिनः",
-     "en": "Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: \"There is naught but this\";",
+     "en": "Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: “There is naught but this”;",
      "hi": null
     },
     {
@@ -937,21 +940,21 @@
      "id": "3.10",
      "speaker": null,
      "sa": "सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः ।\nअनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक्",
-     "en": "Having in ancient times emanated mankind together with sacrifice, the Lord of emanation said: \"By this shall ye propagate; be this to you the giver of desire;",
+     "en": "Having in ancient times emanated mankind together with sacrifice, the Lord of emanation said: “By this shall ye propagate; be this to you the giver of desire;",
      "hi": null
     },
     {
      "id": "3.11",
      "speaker": null,
      "sa": "देवान्भावयतानेन ते देवा भावयन्तु वः ।\nपरस्परं भावयन्तः श्रेयः परमवाप्स्यथ",
-     "en": "\"With this nourish ye the Shining Ones, and may the Shining Ones nourish you; thus nourishing one another ye shall reap the supremest good.",
+     "en": "“With this nourish ye the Shining Ones, and may the Shining Ones nourish you; thus nourishing one another ye shall reap the supremest good.",
      "hi": null
     },
     {
      "id": "3.12",
      "speaker": null,
      "sa": "इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः ।\nतैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः",
-     "en": "\"For, nourished by sacrifice, the Shining Ones shall bestow on you the enjoyments you desire.\" A thief verily is he who enjoyeth what is given by Them without returning Them aught.",
+     "en": "“For, nourished by sacrifice, the Shining Ones shall bestow on you the enjoyments you desire.” A thief verily is he who enjoyeth what is given by Them without returning Them aught.",
      "hi": null
     },
     {
@@ -1056,14 +1059,14 @@
      "id": "3.27",
      "speaker": null,
      "sa": "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।\nअहंकारविमूढात्मा कर्ताहमिति मन्यते",
-     "en": "All actions are wrought by the quali- ties of nature only. The self, deluded by egoism, thinketh: \"I am the doer.\"",
+     "en": "All actions are wrought by the quali- ties of nature only. The self, deluded by egoism, thinketh: “I am the doer.”",
      "hi": null
     },
     {
      "id": "3.28",
      "speaker": null,
      "sa": "तत्त्ववित्तु महाबाहो गुणकर्मविभागयोः ।\nगुणा गुणेषु वर्तन्त इति मत्वा न सज्जते",
-     "en": "But he, O mighty-armed, who knoweth the essence of the divisions of the qualities and functions, holding that \"the qualities move amid the qualities,\" is not attached.",
+     "en": "But he, O mighty-armed, who knoweth the essence of the divisions of the qualities and functions, holding that “the qualities move amid the qualities,” is not attached.",
      "hi": null
     },
     {
@@ -1112,7 +1115,7 @@
      "id": "3.35",
      "speaker": null,
      "sa": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।\nस्वधर्मे निधनं श्रेयः परधर्मो भयावहः",
-     "en": "Better one's own duty, though destitute of merit, than the duty of another, well discharged. Better death in the discharge of one's own duty; the duty of another is full of danger.",
+     "en": "Better one’s own duty, though destitute of merit, than the duty of another, well discharged. Better death in the discharge of one’s own duty; the duty of another is full of danger.",
      "hi": null
     },
     {
@@ -1288,7 +1291,7 @@
      "id": "4.16",
      "speaker": null,
      "sa": "किं कर्म किमकर्मेति कवयोऽप्यत्र मोहिताः ।\nतत्ते कर्म प्रवक्ष्यामि यज्ज्ञात्वा मोक्ष्यसेऽशुभात्",
-     "en": "\"What is action, what inaction\"? Even the wise are herein perplexed. Therefore I will declare to thee the action by knowing which thou shalt be loosed from evil.",
+     "en": "“What is action, what inaction”? Even the wise are herein perplexed. Therefore I will declare to thee the action by knowing which thou shalt be loosed from evil.",
      "hi": null
     },
     {
@@ -1512,7 +1515,7 @@
     {
      "id": "5.5",
      "speaker": null,
-     "sa": "यत्सांख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते ।\nएकं सांख्यं च योगं च यः पश्यति स: पश्यति",
+     "sa": "यत्सांख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते ।\nएकं सांख्यं च योगं च यः पश्यति स पश्यति",
      "en": "That place which is gained by the Sânkhyas is reached by the Yogîs also. He seeth, who seeth that the Sânkhya and the Yoga are one.",
      "hi": null
     },
@@ -1533,15 +1536,15 @@
     {
      "id": "5.8",
      "speaker": null,
-     "sa": "नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित् ।\nपश्यञ्श्रृण्वन्स्पृशञ्जिघ्रन्नश्नन्‌गच्छन्स्वपञ्श्वसन्",
-     "en": "\"I do not anything,\" should think the harmonised one, who knoweth the essence of things; seeing, hearing, touching, smelling, eating, moving, sleeping, breathing.",
+     "sa": "नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित् ।\nपश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपञ्श्वसन्",
+     "en": "“I do not anything,” should think the harmonised one, who knoweth the essence of things; seeing, hearing, touching, smelling, eating, moving, sleeping, breathing.",
      "hi": null
     },
     {
      "id": "5.9",
      "speaker": null,
      "sa": "प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि ।\nइन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन्",
-     "en": "Speaking, giving, grasping, opening and closing the eyes, he holdeth: \"The senses move among the objects of the senses.\"",
+     "en": "Speaking, giving, grasping, opening and closing the eyes, he holdeth: “The senses move among the objects of the senses.”",
      "hi": null
     },
     {
@@ -1596,7 +1599,7 @@
     {
      "id": "5.17",
      "speaker": null,
-     "sa": "तद्‌बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः ।\nगच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धूतकल्मषाः",
+     "sa": "तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः ।\nगच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धूतकल्मषाः",
      "en": "Thinking on That, merged in That, established in That, solely devoted to That, they go whence there is no return, their sins dispelled by wisdom.",
      "hi": null
     },
@@ -1724,7 +1727,7 @@
      "id": "6.5",
      "speaker": null,
      "sa": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः",
-     "en": "Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self's enemy;",
+     "en": "Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self’s enemy;",
      "hi": null
     },
     {
@@ -1815,7 +1818,7 @@
      "id": "6.18",
      "speaker": null,
      "sa": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते ।\nनिःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा",
-     "en": "When his subdued thought is fixed on the Self, free from longing after all desirable things, then it is said, \"he is harmonised.\"",
+     "en": "When his subdued thought is fixed on the Self, free from longing after all desirable things, then it is said, “he is harmonised.”",
      "hi": null
     },
     {
@@ -1849,7 +1852,7 @@
     {
      "id": "6.23",
      "speaker": null,
-     "sa": "तं विद्याद्‌दुःखसंयोगवियोगं योगसंज्ञितम् ।\nस निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा",
+     "sa": "तं विद्याद्दुःखसंयोगवियोगं योगसंज्ञितम् ।\nस निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा",
      "en": "That should be known by the name of yoga, this disconnection from the union with pain. This yoga must be clung to with a firm conviction and with undesponding mind.",
      "hi": null
     },
@@ -1863,7 +1866,7 @@
     {
      "id": "6.25",
      "speaker": null,
-     "sa": "शनैः शनैरुपरमेद्‌बुद्ध्या धृतिगृहीतया ।\nआत्मसंस्थं मनः कृत्वा न किंचिदपि चिन्तयेत्",
+     "sa": "शनैः शनैरुपरमेद्बुद्ध्या धृतिगृहीतया ।\nआत्मसंस्थं मनः कृत्वा न किंचिदपि चिन्तयेत्",
      "en": "Little by little let him gain tranquillity, by means of Reason controlled by steadiness; having made the mind abide in the Self, let him not think of anything.",
      "hi": null
     },
@@ -1926,7 +1929,7 @@
     {
      "id": "6.34",
      "speaker": null,
-     "sa": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्‌दृढम् ।\nतस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम्",
+     "sa": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्दृढम् ।\nतस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम्",
      "en": "For the mind is verily restless, O Krishna; it is impetuous, strong and difficult to bend. I deem it as hard to curb as the wind.",
      "hi": null
     },
@@ -1968,7 +1971,7 @@
     {
      "id": "6.40",
      "speaker": "श्रीभगवानुवाच",
-     "sa": "पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते ।\nन हि कल्याणकृत्कश्चिद्‌दुर्गतिं तात गच्छति",
+     "sa": "पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते ।\nन हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति",
      "en": "O son of Prithâ, neither in this world nor in the life to come is there destruction for him; never doth any who worketh righteousness, O beloved, tread the path of woe.",
      "hi": null
     },
@@ -2159,7 +2162,7 @@
      "id": "7.19",
      "speaker": null,
      "sa": "बहूनां जन्मनामन्ते ज्ञानवान्मां प्रपद्यते ।\nवासुदेवः सर्वमिति स महात्मा सुदुर्लभः",
-     "en": "At the close of many births the man full of wisdom cometh unto Me; \"Vâsudeva is all.\" saith he, the Mahâtmâ, very difficult to find.",
+     "en": "At the close of many births the man full of wisdom cometh unto Me; “Vâsudeva is all.” saith he, the Mahâtmâ, very difficult to find.",
      "hi": null
     },
     {
@@ -2335,7 +2338,7 @@
      "id": "8.13",
      "speaker": null,
      "sa": "ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन् ।\nयः प्रयाति त्यजन्देहं स याति परमां गतिम्",
-     "en": "\"Aum!\" the one syllabled Eternal, reciting, thinking upon Me, he who goeth forth, abandoning the body, he goeth on the highest path.",
+     "en": "“Aum!” the one syllabled Eternal, reciting, thinking upon Me, he who goeth forth, abandoning the body, he goeth on the highest path.",
      "hi": null
     },
     {
@@ -2391,7 +2394,7 @@
      "id": "8.21",
      "speaker": null,
      "sa": "अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।\nयं प्राप्य न निवर्तन्ते तद्धाम परमं मम",
-     "en": "That unmanifested, \"the Indestructible,\" It is called; It is named the highest Path. They who reach It return not. That is My supreme abode.",
+     "en": "That unmanifested, “the Indestructible,” It is called; It is named the highest Path. They who reach It return not. That is My supreme abode.",
      "hi": null
     },
     {
@@ -2426,7 +2429,7 @@
      "id": "8.26",
      "speaker": null,
      "sa": "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते ।\nएकया यात्यनावृत्तिमन्ययावर्तते पुनः",
-     "en": "Light and darkness, these are thought to be the world's everlasting paths; by the one he goeth who returneth not, by the other he who returneth again.",
+     "en": "Light and darkness, these are thought to be the world’s everlasting paths; by the one he goeth who returneth not, by the other he who returneth again.",
      "hi": null
     },
     {
@@ -3122,7 +3125,7 @@
      "id": "11.18",
      "speaker": null,
      "sa": "त्वमक्षरं परमं वेदितव्यं\nत्वमस्य विश्वस्य परं निधानम् ।\nत्वमव्ययः शाश्वतधर्मगोप्ता\nसनातनस्त्वं पुरुषो मतो मे",
-     "en": "Lofty beyond all thought, unperishing, Thou treasure-house supreme, all-immanent; Eternal Dharma's changeless Guardian, Thou; As immemorial Man I think of Thee.",
+     "en": "Lofty beyond all thought, unperishing, Thou treasure-house supreme, all-immanent; Eternal Dharma’s changeless Guardian, Thou; As immemorial Man I think of Thee.",
      "hi": null
     },
     {
@@ -3143,7 +3146,7 @@
      "id": "11.21",
      "speaker": null,
      "sa": "अमी हि त्वां सुरसंघा विशन्ति\nकेचिद्भीताः प्राञ्जलयो गृणन्ति ।\nस्वस्तीत्युक्त्वा महर्षिसिद्धसंघाः\nस्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः",
-     "en": "To Thee the troops of Suras enter in, Some with joined palms in awe invoking Thee; Banded Maharshis, Siddhas, cry: \"All hail\"! Chanting Thy praises with resounding songs.",
+     "en": "To Thee the troops of Suras enter in, Some with joined palms in awe invoking Thee; Banded Maharshis, Siddhas, cry: “All hail”! Chanting Thy praises with resounding songs.",
      "hi": null
     },
     {
@@ -3171,14 +3174,14 @@
      "id": "11.25",
      "speaker": null,
      "sa": "दंष्ट्राकरालानि च ते मुखानि\nदृष्ट्वैव कालानलसन्निभानि ।\nदिशो न जाने न लभे च शर्म\nप्रसीद देवेश जगन्निवास",
-     "en": "Like Time's destroying flames I see Thy teeth, Upstanding, spread within expanded jaws; Nought know I anywhere, no shelter find; Mercy, O God! refuge of all the worlds!",
+     "en": "Like Time’s destroying flames I see Thy teeth, Upstanding, spread within expanded jaws; Nought know I anywhere, no shelter find; Mercy, O God! refuge of all the worlds!",
      "hi": null
     },
     {
      "id": "11.26",
      "speaker": null,
      "sa": "अमी च त्वां धृतराष्ट्रस्य पुत्राः\nसर्वे सहैवावनिपालसंघैः ।\nभीष्मो द्रोणः सूतपुत्रस्तथासौ\nसहास्मदीयैरपि योधमुख्यैः",
-     "en": "The sons of Dhṛitarâshtra, and with them The multitude of all these kings of earth, Bhîshma, and Drona, Sûta's royal son, And all the noblest warriors of our hosts,",
+     "en": "The sons of Dhṛitarâshtra, and with them The multitude of all these kings of earth, Bhîshma, and Drona, Sûta’s royal son, And all the noblest warriors of our hosts,",
      "hi": null
     },
     {
@@ -3192,7 +3195,7 @@
      "id": "11.28",
      "speaker": null,
      "sa": "यथा नदीनां बहवोऽम्बुवेगाः\nसमुद्रमेवाभिमुखा द्रवन्ति ।\nतथा तवामी नरलोकवीरा\nविशन्ति वक्त्राण्यभिविज्वलन्ति",
-     "en": "As river-floods impetuously rush, Hurling their waters into ocean's lap, So fling themselves into Thy flaming mouths, In haste, these mighty men, these lords of earth.",
+     "en": "As river-floods impetuously rush, Hurling their waters into ocean’s lap, So fling themselves into Thy flaming mouths, In haste, these mighty men, these lords of earth.",
      "hi": null
     },
     {
@@ -3297,7 +3300,7 @@
      "id": "11.43",
      "speaker": null,
      "sa": "पितासि लोकस्य चराचरस्य\nत्वमस्य पूज्यश्च गुरुर्गरीयान् ।\nन त्वत्समोऽस्त्यभ्यधिकः कुतोऽन्यो\nलोकत्रयेऽप्यप्रतिमप्रभाव",
-     "en": "Father of worlds, of all that moves and stands, Worthier of reverence than the Guru's self, There is none like to Thee. Who passeth Thee? Pre-eminent Thy power in all the worlds.",
+     "en": "Father of worlds, of all that moves and stands, Worthier of reverence than the Guru’s self, There is none like to Thee. Who passeth Thee? Pre-eminent Thy power in all the worlds.",
      "hi": null
     },
     {
@@ -3325,7 +3328,7 @@
      "id": "11.47",
      "speaker": "श्रीभगवानुवाच",
      "sa": "मया प्रसन्नेन तवार्जुनेदं\nरूपं परं दर्शितमात्मयोगात् ।\nतेजोमयं विश्वमनन्तमाद्यं\nयन्मे त्वदन्येन न दृष्टपूर्वम्",
-     "en": "Arjuna, by My favour thou hast seen, This loftiest Form by yoga's self revealed! Radiant, all-penetrating, endless, first, That none except thyself hath ever seen.",
+     "en": "Arjuna, by My favour thou hast seen, This loftiest Form by yoga’s self revealed! Radiant, all-penetrating, endless, first, That none except thyself hath ever seen.",
      "hi": null
     },
     {
@@ -3683,7 +3686,7 @@
     {
      "id": "13.21",
      "speaker": null,
-     "sa": "पुरुषः प्रकृतिस्थो हि भुङ्‌क्ते प्रकृतिजान्गुणान् ।\nकारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु",
+     "sa": "पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान्गुणान् ।\nकारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु",
      "en": "Spirit seated in Matter useth the qualities born of Matter; attachment to the qualities is the cause of his births in good and evil wombs.",
      "hi": null
     },
@@ -3944,7 +3947,7 @@
      "id": "14.23",
      "speaker": null,
      "sa": "उदासीनवदासीनो गुणैर्यो न विचाल्यते ।\nगुणा वर्तन्त इत्येव योऽवतिष्ठति नेङ्गते",
-     "en": "He who, seated as a neutral, is unshaken by the qualities; who, saying, \"The qualities revolve,\" standeth apart immovable.",
+     "en": "He who, seated as a neutral, is unshaken by the qualities; who, saying, “The qualities revolve,” standeth apart immovable.",
      "hi": null
     },
     {
@@ -4119,7 +4122,7 @@
     {
      "id": "15.20",
      "speaker": null,
-     "sa": "इति गुह्यतमं शास्त्रमिदमुक्तं मयानघ ।\nएतद्‌बुद्ध्वा बुद्धिमान्स्यात्कृतकृत्यश्च भारत",
+     "sa": "इति गुह्यतमं शास्त्रमिदमुक्तं मयानघ ।\nएतद्बुद्ध्वा बुद्धिमान्स्यात्कृतकृत्यश्च भारत",
      "en": "Thus by Me this most secret teaching hath been told O sinless one. This known, he hath become illuminated and hath finished his work, O Bhârata.",
      "hi": null
     }
@@ -4184,7 +4187,7 @@
      "id": "16.8",
      "speaker": null,
      "sa": "असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् ।\nअपरस्परसंभूतं किमन्यत्कामहैतुकम्",
-     "en": "\"The universe is without truth, without basis,\" they say, \"without a God; brought about by mutual union, and caused by lust and nothing else.\"",
+     "en": "“The universe is without truth, without basis,” they say, “without a God; brought about by mutual union, and caused by lust and nothing else.”",
      "hi": null
     },
     {
@@ -4197,7 +4200,7 @@
     {
      "id": "16.10",
      "speaker": null,
-     "sa": "काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः ।\nमोहाद्‌गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः",
+     "sa": "काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः ।\nमोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः",
      "en": "Surrendering themselves to insatiable desires, possessed with vanity, conceit and arrogance, holding evil ideas through delusion, they engage in action with impure resolves.",
      "hi": null
     },
@@ -4219,21 +4222,21 @@
      "id": "16.13",
      "speaker": null,
      "sa": "इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम् ।\nइदमस्तीदमपि मे भविष्यति पुनर्धनम्",
-     "en": "\"This to-day by me hath been won, that purpose I shall gain; this wealth is mine already, and also this shall be mine in future.",
+     "en": "“This to-day by me hath been won, that purpose I shall gain; this wealth is mine already, and also this shall be mine in future.",
      "hi": null
     },
     {
      "id": "16.14",
      "speaker": null,
      "sa": "असौ मया हतः शत्रुर्हनिष्ये चापरानपि ।\nईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी",
-     "en": "\"I have slain this enemy, and others also I shall slay. I am the Lord, I am the enjoyer, I am perfect, powerful, happy;",
+     "en": "“I have slain this enemy, and others also I shall slay. I am the Lord, I am the enjoyer, I am perfect, powerful, happy;",
      "hi": null
     },
     {
      "id": "16.15",
      "speaker": null,
      "sa": "आढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया ।\nयक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः",
-     "en": "\"I am wealthy, well-born; what other is there that is like unto me? I will sacrifice, I will give alms, I will rejoice.\" Thus deluded by unwisdom,",
+     "en": "“I am wealthy, well-born; what other is there that is like unto me? I will sacrifice, I will give alms, I will rejoice.” Thus deluded by unwisdom,",
      "hi": null
     },
     {
@@ -4260,7 +4263,7 @@
     {
      "id": "16.19",
      "speaker": null,
-     "sa": "तानहं द्विषतः क्रुरान्संसारेषु नराधमान् ।\nक्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु",
+     "sa": "तानहं द्विषतः क्रूरान्संसारेषु नराधमान् ।\nक्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु",
      "en": "These haters, evil, pitiless, vilest among men in the world, I ever throw down into demoniacal wombs.",
      "hi": null
     },
@@ -4366,7 +4369,7 @@
     {
      "id": "17.9",
      "speaker": null,
-     "sa": "कट्‌वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः ।\nआहारा राजसस्येष्टा दुःखशोकामयप्रदाः",
+     "sa": "कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः ।\nआहारा राजसस्येष्टा दुःखशोकामयप्रदाः",
      "en": "The passionate desire foods that are bitter, sour, saline, over-hot, pungent, dry and burning and which produce pain, grief and sickness.",
      "hi": null
     },
@@ -4465,42 +4468,42 @@
      "id": "17.23",
      "speaker": null,
      "sa": "ॐतत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः ।\nब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा",
-     "en": "\"Aum Tat Sat,\" this has been considered to be the threefold designation of the Eternal. By that were ordained of old Brâhmanas, Vedas and sacrifices.",
+     "en": "“Aum Tat Sat,” this has been considered to be the threefold designation of the Eternal. By that were ordained of old Brâhmanas, Vedas and sacrifices.",
      "hi": null
     },
     {
      "id": "17.24",
      "speaker": null,
      "sa": "तस्मादोमित्युदाहृत्य यज्ञदानतपःक्रियाः ।\nप्रवर्तन्ते विधानोक्ताः सततं ब्रह्मवादिनाम्",
-     "en": "Therefore with the pronunciation of \"Aum\" the acts of sacrifice, gift and austerity as laid down in the ordinances are always commenced by the knowers of the Eternal.",
+     "en": "Therefore with the pronunciation of “Aum” the acts of sacrifice, gift and austerity as laid down in the ordinances are always commenced by the knowers of the Eternal.",
      "hi": null
     },
     {
      "id": "17.25",
      "speaker": null,
      "sa": "तदित्यनभिसन्धाय फलं यज्ञतपःक्रियाः ।\nदानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः",
-     "en": "With the pronunciation of \"Tat\" and without aiming at fruit are performed the various acts of sacrifice, austerity and gift, by those desiring liberation.",
+     "en": "With the pronunciation of “Tat” and without aiming at fruit are performed the various acts of sacrifice, austerity and gift, by those desiring liberation.",
      "hi": null
     },
     {
      "id": "17.26",
      "speaker": null,
      "sa": "सद्भावे साधुभावे च सदित्येतत्प्रयुज्यते ।\nप्रशस्ते कर्मणि तथा सच्छब्दः पार्थ युज्यते",
-     "en": "\"Sat\" is used in the sense of reality and goodness; likewise, O Pârtha, the word \"Sat\" is used in the sense of a good work.",
+     "en": "“Sat” is used in the sense of reality and goodness; likewise, O Pârtha, the word “Sat” is used in the sense of a good work.",
      "hi": null
     },
     {
      "id": "17.27",
      "speaker": null,
      "sa": "यज्ञे तपसि दाने च स्थितिः सदिति चोच्यते ।\nकर्म चैव तदर्थीयं सदित्येवाभिधीयते",
-     "en": "Steadfastness in sacrifice, austerity and gift is also called \"Sat\", and action for the sake of the Supreme is also named \"Sat.\"",
+     "en": "Steadfastness in sacrifice, austerity and gift is also called “Sat”, and action for the sake of the Supreme is also named “Sat.”",
      "hi": null
     },
     {
      "id": "17.28",
      "speaker": null,
      "sa": "अश्रद्धया हुतं दत्तं तपस्तप्तं कृतं च यत् ।\nअसदित्युच्यते पार्थ न च तत्प्रेत्य नो इह",
-     "en": "Whatsoever is wrought without faith, oblation, gift, austerity, or other deed, \"Asat\" it is called, O Pârtha; it is nought, here or hereafter.",
+     "en": "Whatsoever is wrought without faith, oblation, gift, austerity, or other deed, “Asat” it is called, O Pârtha; it is nought, here or hereafter.",
      "hi": null
     }
    ]
@@ -4529,7 +4532,7 @@
      "id": "18.3",
      "speaker": null,
      "sa": "त्याज्यं दोषवदित्येके कर्म प्राहुर्मनीषिणः ।\nयज्ञदानतपःकर्म न त्याज्यमिति चापरे",
-     "en": "\"Action should be relinquished as an evil,\" declare some thoughtful men; \"acts of sacrifice, gift and austerity should not be relinquished,\" say others.",
+     "en": "“Action should be relinquished as an evil,” declare some thoughtful men; “acts of sacrifice, gift and austerity should not be relinquished,” say others.",
      "hi": null
     },
     {
@@ -4564,14 +4567,14 @@
      "id": "18.8",
      "speaker": null,
      "sa": "दुःखमित्येव यत्कर्म कायक्लेशभयात्त्यजेत् ।\nस कृत्वा राजसं त्यागं नैव त्यागफलं लभेत्",
-     "en": "He who relinquisheth an action from fear of physical suffering, saying \"Painful,\" thus performing a passionate relinquishment, obtaineth not the fruit of relinquishment.",
+     "en": "He who relinquisheth an action from fear of physical suffering, saying “Painful,” thus performing a passionate relinquishment, obtaineth not the fruit of relinquishment.",
      "hi": null
     },
     {
      "id": "18.9",
      "speaker": null,
      "sa": "कार्यमित्येव यत्कर्म नियतं क्रियतेऽर्जुन ।\nसङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः",
-     "en": "He who performeth a prescribed action, saying, \"it ought to be done,\" O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure.",
+     "en": "He who performeth a prescribed action, saying, “it ought to be done,” O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure.",
      "hi": null
     },
     {
@@ -4612,7 +4615,7 @@
     {
      "id": "18.15",
      "speaker": null,
-     "sa": "शरीरवाङ्‌मनोभिर्यत्कर्म प्रारभते नरः ।\nन्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः",
+     "sa": "शरीरवाङ्मनोभिर्यत्कर्म प्रारभते नरः ।\nन्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः",
      "en": "Whatever action a man performeth by his body, speech and mind, whether right or the reverse, these five are the cause thereof.",
      "hi": null
     },
@@ -4837,7 +4840,7 @@
      "id": "18.47",
      "speaker": null,
      "sa": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।\nस्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम्",
-     "en": "Better is one's own duty though destitute of merits than the well-executed duty of another. He who doeth the duty laid down by his own nature incurreth not sin.",
+     "en": "Better is one’s own duty though destitute of merits than the well-executed duty of another. He who doeth the duty laid down by his own nature incurreth not sin.",
      "hi": null
     },
     {
@@ -4864,7 +4867,7 @@
     {
      "id": "18.51",
      "speaker": null,
-     "sa": "बुद्ध्या विशुद्ध्या युक्तो धृत्यात्मानं नियम्य च ।\nशब्दादीन्विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च",
+     "sa": "बुद्ध्या विशुद्धया युक्तो धृत्यात्मानं नियम्य च ।\nशब्दादीन्विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च",
      "en": "United to this Reason, purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice,",
      "hi": null
     },
@@ -4921,7 +4924,7 @@
      "id": "18.59",
      "speaker": null,
      "sa": "यदहंकारमाश्रित्य न योत्स्य इति मन्यसे ।\nमिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यति",
-     "en": "Entrenched in egoism, thou thinkest, \"I will not fight;\" to no purpose thy determination; nature will constrain thee.",
+     "en": "Entrenched in egoism, thou thinkest, “I will not fight;” to no purpose thy determination; nature will constrain thee.",
      "hi": null
     },
     {
@@ -4935,7 +4938,7 @@
      "id": "18.61",
      "speaker": null,
      "sa": "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।\nभ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया",
-     "en": "The Lord dwelleth in the hearts of all beings, O Arjuna, by His illusive Power causing all beings to revolve, as though mounted on a potter's wheel.",
+     "en": "The Lord dwelleth in the hearts of all beings, O Arjuna, by His illusive Power causing all beings to revolve, as though mounted on a potter’s wheel.",
      "hi": null
     },
     {
@@ -4948,7 +4951,7 @@
     {
      "id": "18.63",
      "speaker": null,
-     "sa": "इति ते ज्ञानमाख्यातं गुह्याद्‌गुह्यतरं मया ।\nविमृश्यैतदशेषेण यथेच्छसि तथा कुरु",
+     "sa": "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया ।\nविमृश्यैतदशेषेण यथेच्छसि तथा कुरु",
      "en": "Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.",
      "hi": null
     },
@@ -5054,10 +5057,13 @@
      "id": "18.78",
      "speaker": null,
      "sa": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः ।\nतत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम",
-     "en": "Wherever is Krishna, Yoga's Lord, wherever is Pârtha, the archer, assured are there prosperity, victory and happiness. So I think.",
+     "en": "Wherever is Krishna, Yoga’s Lord, wherever is Pârtha, the archer, assured are there prosperity, victory and happiness. So I think.",
      "hi": null
     }
    ]
   }
- ]
+ ],
+ "category": "From the Mahabharata",
+ "cover": "#A33B12",
+ "order": 1
 }

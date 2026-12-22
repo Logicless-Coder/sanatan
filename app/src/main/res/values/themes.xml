@@ -1,5 +1,5 @@
 <resources>
     <style name="Theme.Sanatan" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">#FBF6EC</item>
+        <item name="android:windowBackground">#FCFCFA</item>
     </style>
 </resources>

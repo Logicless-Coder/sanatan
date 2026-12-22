@@ -1,0 +1,294 @@
+{
+ "id": "kena-upanishad",
+ "title": "केनोपनिषत्",
+ "titleEn": "Kena Upanishad",
+ "category": "Upanishads",
+ "cover": "#1F5C4D",
+ "order": 11,
+ "source": "https://sa.wikisource.org/wiki/केनोपनिषद्",
+ "license": "Sanskrit text: ancient work, public domain; transcription by Wikisource contributors (CC BY-SA 4.0). English: F. Max Müller, The Upanishads (Sacred Books of the East, vol. 1, 1879), public domain.",
+ "translationSource": {
+  "en": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_1/Talavakâra-upanishad",
+  "hi": null
+ },
+ "notes": [
+  "4 small slips in the transcription were corrected. The list is kept with the app's source code.",
+  "Müller marked some Sanskrit sounds with italic letters. They are spelled out here as they sound, with ch and j."
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "प्रथमः खण्डः",
+   "titleEn": "First Part",
+   "verses": [
+    {
+     "id": "1.1",
+     "speaker": null,
+     "sa": "ॐ केनेषितं पतति प्रेषितं मनः\nकेन प्राणः प्रथमः प्रैति युक्तः ।\nकेनेषितां वाचमिमां वदन्ति\nचक्षुः श्रोत्रं क उ देवो युनक्ति",
+     "en": "The Pupil asks: ‘At whose wish does the mind sent forth proceed on its errand? At whose command does the first breath go forth? At whose wish do we utter this speech? What god directs the eye, or the ear?’",
+     "hi": null
+    },
+    {
+     "id": "1.2",
+     "speaker": null,
+     "sa": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य प्राणः चक्षुषश्चक्षुः ।\nअतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति",
+     "en": "The Teacher replies: It is the ear of the ear, the mind of the mind, the speech of speech, the breath of breath, and the eye of the eye. When freed (from the senses) the wise, on departing from this world, become immortal.",
+     "hi": null
+    },
+    {
+     "id": "1.3",
+     "speaker": null,
+     "sa": "न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः ।\nन विद्मो न विजानीमो यथैतदनुशिष्यात्",
+     "en": "‘The eye does not go thither, nor speech, nor mind. We do not know, we do not understand, how any one can teach it.",
+     "hi": null
+    },
+    {
+     "id": "1.4",
+     "speaker": null,
+     "sa": "अन्यदेव तद्विदितादथो अविदितादधि ।\nइति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे",
+     "en": "‘It is different from the known, it is also above the unknown, thus we have heard from those of old, who taught us this.",
+     "hi": null
+    },
+    {
+     "id": "1.5",
+     "speaker": null,
+     "sa": "यद्वाचाऽनभ्युदितं येन वागभ्युद्यते ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते",
+     "en": "‘That which is not expressed by speech and by which speech is expressed, that alone know as Brahman, not that which people here adore.",
+     "hi": null
+    },
+    {
+     "id": "1.6",
+     "speaker": null,
+     "sa": "यन्मनसा न मनुते येनाहुर्मनो मतम् ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते",
+     "en": "‘That which does not think by mind, and by which, they say, mind is thought, that alone know as Brahman, not that which people here adore.",
+     "hi": null
+    },
+    {
+     "id": "1.7",
+     "speaker": null,
+     "sa": "यच्चक्षुषा न पश्यति येन चक्षूँषि पश्यति ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते",
+     "en": "‘That which does not see by the eye, and by which one sees (the work of) the eyes, that alone know as Brahman, not that which people here adore.",
+     "hi": null
+    },
+    {
+     "id": "1.8",
+     "speaker": null,
+     "sa": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते",
+     "en": "‘That which does not hear by the ear, and by which the ear is heard, that alone know as Brahman, not that which people here adore.",
+     "hi": null
+    },
+    {
+     "id": "1.9",
+     "speaker": null,
+     "sa": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते",
+     "en": "‘That which does not breathe by breath, and by which breath is drawn, that alone know as Brahman, not that which people here adore.’",
+     "hi": null
+    }
+   ],
+   "invocation": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि । सर्वं ब्रह्मौपनिषदं माऽहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं मेऽस्तु । तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ।\nॐ शान्तिः शान्तिः शान्तिः ॥"
+  },
+  {
+   "number": 2,
+   "title": "द्वितीयः खण्डः",
+   "titleEn": "Second Part",
+   "verses": [
+    {
+     "id": "2.1",
+     "speaker": null,
+     "sa": "यदि मन्यसे सुवेदेति दहरमेवापि नूनं त्वं वेत्थ ब्रह्मणो रूपम् ।\nयदस्य त्वं यदस्य देवेष्वथ नु मीमाँस्येमेव ते मन्ये विदितम्",
+     "en": "The Teacher says: ‘If thou thinkest I know it well; then thou knowest surely but little, what is that form of Brahman known, it may be, to thee?’",
+     "hi": null
+    },
+    {
+     "id": "2.2",
+     "speaker": null,
+     "sa": "नाहं मन्ये सुवेदेति नो न वेदेति वेद च ।\nयो नस्तद्वेद तद्वेद नो न वेदेति वेद च",
+     "en": "The Pupil says: ‘I do not think I know it well, nor do I know that I do not know it. He among us who knows this, he knows it, nor does he know that he does not know it.",
+     "hi": null
+    },
+    {
+     "id": "2.3",
+     "speaker": null,
+     "sa": "यस्यामतं तस्य मतं मतं यस्य न वेद सः ।\nअविज्ञातं विजानतां विज्ञातमविजानताम्",
+     "en": "‘He by whom it (Brahman) is not thought, by him it is thought; he by whom it is thought, knows it not. It is not understood by those who understand it, it is understood by those who do not understand it.",
+     "hi": null
+    },
+    {
+     "id": "2.4",
+     "speaker": null,
+     "sa": "प्रतिबोधविदितं मतममृतत्वं हि विन्दते ।\nआत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम्",
+     "en": "‘It is thought to be known (as if) by awakening, and (then) we obtain immortality indeed. By the Self we obtain strength, by knowledge we obtain immortality.",
+     "hi": null
+    },
+    {
+     "id": "2.5",
+     "speaker": null,
+     "sa": "इह चेदवेदीदथ सत्यमस्ति\nन चेदिहावेदीन्महती विनष्टिः ।\nभूतेषु भूतेषु विचित्य धीराः\nप्रेत्यास्माल्लोकादमृता भवन्ति",
+     "en": "‘If a man know this here, that is the true (end of life); if he does not know this here, then there is great destruction (new births). The wise who have thought on all things (and recognised the Self in them) become immortal, when they have departed from this world.’",
+     "hi": null
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "तृतीयः खण्डः",
+   "titleEn": "Third Part",
+   "verses": [
+    {
+     "id": "3.1",
+     "speaker": null,
+     "sa": "ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो विजये देवा अमहीयन्त",
+     "en": "Brahman obtained the victory for the Devas. The Devas became elated by the victory of Brahman, and they thought, this victory is ours only, this greatness is ours only.",
+     "hi": null
+    },
+    {
+     "id": "3.2",
+     "speaker": null,
+     "sa": "त ऐक्षन्तास्माकमेवायं विजयोऽस्माकमेवायं महिमेति ।\nतद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानत किमिदं यक्षमिति",
+     "en": "Brahman perceived this and appeared to them. But they did not know it, and said: ‘What sprite (yaksha or yakshya) is this?’",
+     "hi": null
+    },
+    {
+     "id": "3.3",
+     "speaker": null,
+     "sa": "तेऽग्निमब्रुवन् जातवेद एतद्विजानीहि किमिदं यक्षमिति तथेति",
+     "en": "They said to Agni (fire): ‘O Jâtavedas, find out what sprite this is.’ ‘Yes,’ he said.",
+     "hi": null
+    },
+    {
+     "id": "3.4",
+     "speaker": null,
+     "sa": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीत्यग्निर्वा अहमस्मीत्यब्रवीज्जातवेदा वा अहमस्मीति",
+     "en": "He ran toward it, and Brahman said to him: ‘Who are you?’ He replied: ‘I am Agni, I am Jâtavedas.’",
+     "hi": null
+    },
+    {
+     "id": "3.5",
+     "speaker": null,
+     "sa": "तस्मिँस्त्वयि किं वीर्यमित्यपीदँ सर्वं दहेयं यदिदं पृथिव्यामिति",
+     "en": "Brahman said: ‘What power is in you?’ Agni replied: ‘I could burn all whatever there is on earth.’",
+     "hi": null
+    },
+    {
+     "id": "3.6",
+     "speaker": null,
+     "sa": "तस्मै तृणं निदधावेतद्दहेति । तदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति",
+     "en": "Brahman put a straw before him, saying: ‘Burn this.’ He went towards it with all his might, but he could not burn it. Then he returned thence and said: ‘I could not find out what sprite this is.’",
+     "hi": null
+    },
+    {
+     "id": "3.7",
+     "speaker": null,
+     "sa": "अथ वायुमब्रुवन्वायवेतद्विजानीहि किमेतद्यक्षमिति तथेति",
+     "en": "Then they said to Vâyu (air): ‘O Vâyu, find out what sprite this is.’ ‘Yes,’ he said.",
+     "hi": null
+    },
+    {
+     "id": "3.8",
+     "speaker": null,
+     "sa": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीति वायुर्वा अहमस्मीत्यब्रवीन्मातरिश्वा वा अहमस्मीति",
+     "en": "He ran toward it, and Brahman said to him: ‘Who are you?’ He replied: ‘I am Vâyu, I am Mâtarishvan.’",
+     "hi": null
+    },
+    {
+     "id": "3.9",
+     "speaker": null,
+     "sa": "तस्मिँस्त्वयि किं वीर्यमित्यपीदँ सर्वमाददीय यदिदं पृथिव्यामिति",
+     "en": "Brahman said: ‘What power is in you?’ Vâyu replied: ‘I could take up all whatever there is on earth.’",
+     "hi": null
+    },
+    {
+     "id": "3.10",
+     "speaker": null,
+     "sa": "तस्मै तृणं निदधावेतदादत्स्वेति तदुपप्रेयाय सर्वजवेन तन्न शशाकादातुम् । स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति",
+     "en": "Brahman put a straw before him, saying: ‘Take it up.’ He went towards it with all his might, but he could not take it up. Then he returned thence and said: ‘I could not find out what sprite this is.’",
+     "hi": null
+    },
+    {
+     "id": "3.11",
+     "speaker": null,
+     "sa": "अथेन्द्रमब्रुवन्मघवन्नेतद्विजानीहि किमेतद्यक्षमिति तथेति तदभ्यद्रवत्तस्मात्तिरोदधे",
+     "en": "Then they said to Indra: ‘O Maghavan, find out what sprite this is.’ He went towards it, but it disappeared from before him.",
+     "hi": null
+    },
+    {
+     "id": "3.12",
+     "speaker": null,
+     "sa": "स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहुशोभमानामुमाँ हैमवतीं ताँहोवाच किमेतद्यक्षमिति",
+     "en": "Then in the same space (ether) he came towards a woman, highly adorned: it was Umâ, the daughter of Himavat. He said to her: ‘Who is that sprite?’",
+     "hi": null
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "चतुर्थः खण्डः",
+   "titleEn": "Fourth Part",
+   "verses": [
+    {
+     "id": "4.1",
+     "speaker": null,
+     "sa": "सा ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति ततो हैव विदाञ्चकार ब्रह्मेति",
+     "en": "She replied: ‘It is Brahman. It is through the victory of Brahman that you have thus become great.’ After that he knew that it was Brahman.",
+     "hi": null
+    },
+    {
+     "id": "4.2",
+     "speaker": null,
+     "sa": "तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति",
+     "en": "Therefore these Devas, viz. Agni, Vâyu, and Indra, are, as it were, above the other gods, for they touched it (the Brahman) nearest.",
+     "hi": null
+    },
+    {
+     "id": "4.3",
+     "speaker": null,
+     "sa": "तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान् स ह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति",
+     "en": "And therefore Indra is, as it were, above the other gods, for he touched it nearest, he first knew it.",
+     "hi": null
+    },
+    {
+     "id": "4.4",
+     "speaker": null,
+     "sa": "तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३ इतीन् न्यमीमिषदा३ इत्यधिदैवतम्",
+     "en": "This is the teaching of Brahman, with regard to the gods (mythological): It is that which now flashes forth in the lightning, and now vanishes again.",
+     "hi": null
+    },
+    {
+     "id": "4.5",
+     "speaker": null,
+     "sa": "अथाध्यात्मं यदेतद्गच्छतीव च मनोऽनेन चैतदुपस्मरत्यभीक्ष्णँ सङ्कल्पः",
+     "en": "And this is the teaching of Brahman, with regard to the body (psychological): It is that which seems to move as mind, and by it imagination remembers again and again.",
+     "hi": null
+    },
+    {
+     "id": "4.6",
+     "speaker": null,
+     "sa": "तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि हैनँ सर्वाणि भूतानि संवाञ्छन्ति",
+     "en": "That Brahman is called Tadvana, by the name of Tadvana it is to be meditated on. All beings have a desire for him who knows this.",
+     "hi": null
+    },
+    {
+     "id": "4.7",
+     "speaker": null,
+     "sa": "उपनिषदं भो ब्रूहीत्युक्ता त उपनिषद्ब्राह्मीं वाव त उपनिषदमब्रूमेति",
+     "en": "The Teacher: ‘As you have asked me to tell you the Upanishad, the Upanishad has now been told you. We have told you the Brâhmî Upanishad.",
+     "hi": null
+    },
+    {
+     "id": "4.8",
+     "speaker": null,
+     "sa": "तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम्",
+     "en": "‘The feet on which that Upanishad stands are penance, restraint, sacrifice; the Vedas are all its limbs, the True is its abode.",
+     "hi": null
+    },
+    {
+     "id": "4.9",
+     "speaker": null,
+     "sa": "यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति",
+     "en": "‘He who knows this Upanishad, and has shaken off all evil, stands in the endless, unconquerable world of heaven, yea, in the world of heaven.’",
+     "hi": null
+    }
+   ]
+  }
+ ]
+}

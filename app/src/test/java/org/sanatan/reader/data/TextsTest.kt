@@ -18,7 +18,13 @@ class TextsTest {
             val s = json.decodeFromString(Scripture.serializer(), f.readText())
             val flat = s.flatten()
             assertTrue("${f.name} has no verses", flat.isNotEmpty())
-            flat.forEach { assertTrue("${it.verse.id} empty", it.verse.sa.isNotBlank()) }
+            assertEquals("${f.name} repeats a verse id", flat.size, flat.map { it.verse.id }.toSet().size)
+            flat.forEach {
+                assertTrue("${f.name} ${it.verse.id} empty", it.verse.sa.isNotBlank())
+                // Only Devanagari, spaces, line breaks and the hyphen that joins two quarters.
+                assertTrue("${f.name} ${it.verse.id} has a stray character", it.verse.sa.all { ch -> ch in '\u0900'..'\u097F' || ch in " \n-" })
+                assertTrue("${f.name} ${it.verse.id} has leftover markup", it.verse.en.orEmpty().none { ch -> ch in "{}<>|[]\"" })
+            }
         }
     }
 
@@ -28,6 +34,14 @@ class TextsTest {
         val flat = s.flatten()
         assertEquals(700, flat.size)
         assertEquals("कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥ ४७ ॥", flat.first { it.verse.id == "2.47" }.saMarked)
-        assertTrue(s.translationSourceLines().isNotEmpty())
+        assertTrue(s.translationLinks().isNotEmpty())
+    }
+
+    @Test fun upanishadsAreComplete() {
+        for ((id, count) in mapOf("isha" to 18, "kena" to 35, "katha" to 120, "mundaka" to 64, "mandukya" to 12)) {
+            val s = json.decodeFromString(Scripture.serializer(), File(dir, "$id-upanishad.json").readText())
+            assertEquals(id, count, s.flatten().size)
+            if (id != "mandukya") assertTrue(id, s.flatten().all { it.verse.en != null })
+        }
     }
 }

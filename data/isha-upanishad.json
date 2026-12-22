@@ -1,0 +1,154 @@
+{
+ "id": "isha-upanishad",
+ "title": "ईशोपनिषत्",
+ "titleEn": "Isha Upanishad",
+ "category": "Upanishads",
+ "cover": "#23407A",
+ "order": 10,
+ "source": "https://sa.wikisource.org/wiki/ईशोपनिषत्",
+ "license": "Sanskrit text: ancient work, public domain; transcription by Wikisource contributors (CC BY-SA 4.0). English: F. Max Müller, The Upanishads (Sacred Books of the East, vol. 1, 1879), public domain.",
+ "translationSource": {
+  "en": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_1/Vâgasaneyi-samhitâ-upanishad",
+  "hi": null
+ },
+ "notes": [
+  "1 small slips in the transcription were corrected. The list is kept with the app's source code.",
+  "Müller marked some Sanskrit sounds with italic letters. They are spelled out here as they sound, with ch and j."
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "ईशोपनिषत्",
+   "titleEn": null,
+   "verses": [
+    {
+     "id": "1",
+     "speaker": null,
+     "sa": "ॐ ईशा वास्यमिदँ सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्",
+     "en": "All this, whatsoever moves on earth, is to be hidden in the Lord (the Self). When thou hast surrendered all this, then thou mayest enjoy. Do not covet the wealth of any man!",
+     "hi": null
+    },
+    {
+     "id": "2",
+     "speaker": null,
+     "sa": "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतँ समाः ।\nएवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे",
+     "en": "Though a man may wish to live a hundred years, performing works, it will be thus with him; but not in any other way: work will thus not cling to a man.",
+     "hi": null
+    },
+    {
+     "id": "3",
+     "speaker": null,
+     "sa": "असुर्या नाम ते लोका अन्धेन तमसाऽऽवृताः ।\nताँस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः",
+     "en": "There are the worlds of the Asuras covered with blind darkness. Those who have destroyed their self (who perform works, without having arrived at a knowledge of the true Self), go after death to those worlds.",
+     "hi": null
+    },
+    {
+     "id": "4",
+     "speaker": null,
+     "sa": "अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन्पूर्वमर्षत् ।\nतद्धावतोऽन्यानत्येति तिष्ठत्तस्मिन्नपो मातरिश्वा दधाति",
+     "en": "That one (the Self), though never stirring, is swifter than thought. The Devas (senses) never reached it, it walked before them. Though standing still, it overtakes the others who are running. Mâtarishvan (the wind, the moving spirit) bestows powers on it.",
+     "hi": null
+    },
+    {
+     "id": "5",
+     "speaker": null,
+     "sa": "तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।\nतदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः",
+     "en": "It stirs and it stirs not; it is far, and likewise near. It is inside of all this, and it is outside of all this.",
+     "hi": null
+    },
+    {
+     "id": "6",
+     "speaker": null,
+     "sa": "यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति ।\nसर्वभूतेषु चात्मानं ततो न विजुगुप्सते",
+     "en": "And he who beholds all beings in the Self, and the Self in all beings, he never turns away from it.",
+     "hi": null
+    },
+    {
+     "id": "7",
+     "speaker": null,
+     "sa": "यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः ।\nतत्र को मोहः कः शोक एकत्वमनुपश्यतः",
+     "en": "When to a man who understands, the Self has become all things, what sorrow, what trouble can there be to him who once beheld that unity?",
+     "hi": null
+    },
+    {
+     "id": "8",
+     "speaker": null,
+     "sa": "स पर्यगाच्छुक्रमकायमव्रणमस्नाविरँ शुद्धमपापविद्धम् ।\nकविर्मनीषी परिभूः स्वयम्भूर्याथातथ्यतोऽर्थान् व्यदधाच्छाश्वतीभ्यः समाभ्यः",
+     "en": "He (the Self) encircled all, bright, incorporeal, scatheless, without muscles, pure, untouched by evil; a seer, wise, omnipresent, self-existent, he disposed all things rightly for eternal years.",
+     "hi": null
+    },
+    {
+     "id": "9",
+     "speaker": null,
+     "sa": "अन्धं तमः प्रविशन्ति येऽविद्यामुपासते ।\nततो भूय इव ते तमो य उ विद्यायाँ रताः",
+     "en": "All who worship what is not real knowledge (good works), enter into blind darkness: those who delight in real knowledge, enter, as it were, into greater darkness.",
+     "hi": null
+    },
+    {
+     "id": "10",
+     "speaker": null,
+     "sa": "अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया ।\nइति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे",
+     "en": "One thing, they say, is obtained from real knowledge; another, they say, from what is not knowledge. Thus we have heard from the wise who taught us this.",
+     "hi": null
+    },
+    {
+     "id": "11",
+     "speaker": null,
+     "sa": "विद्यां चाविद्यां च यस्तद्वेदोभयँ सह ।\nअविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते",
+     "en": "He who knows at the same time both knowledge and not-knowledge, overcomes death through not-knowledge, and obtains immortality through knowledge.",
+     "hi": null
+    },
+    {
+     "id": "12",
+     "speaker": null,
+     "sa": "अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते ।\nततो भूय इव ते तमो य उ सम्भूत्याँ रताः",
+     "en": "All who worship what is not the true cause, enter into blind darkness: those who delight in the true cause, enter, as it were, into greater darkness.",
+     "hi": null
+    },
+    {
+     "id": "13",
+     "speaker": null,
+     "sa": "अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात् ।\nइति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे",
+     "en": "One thing, they say, is obtained from (knowledge of) the cause; another, they say, from (knowledge of) what is not the cause. Thus we have heard from the wise who taught us this.",
+     "hi": null
+    },
+    {
+     "id": "14",
+     "speaker": null,
+     "sa": "सम्भूतिं च विनाशं च यस्तद्वेदोभयँ सह ।\nविनाशेन मृत्युं तीर्त्वा सम्भूत्याऽमृतमश्नुते",
+     "en": "He who knows at the same time both the cause and the destruction (the perishable body), overcomes death by destruction (the perishable body), and obtains immortality through (knowledge of) the true cause.",
+     "hi": null
+    },
+    {
+     "id": "15",
+     "speaker": null,
+     "sa": "हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् ।\nतत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये",
+     "en": "The door of the True is covered with a golden disk. Open that, O Pûshan, that we may see the nature of the True.",
+     "hi": null
+    },
+    {
+     "id": "16",
+     "speaker": null,
+     "sa": "पूषन्नेकर्षे यम सूर्य प्राजापत्य व्यूह रश्मीन् समूह तेजः ।\nयत्ते रूपं कल्याणतमं तत्ते पश्यामि योऽसावसौ पुरुषः सोऽहमस्मि",
+     "en": "O Pûshan, only seer, Yama (judge), Sûrya (sun), son of Prajâpati, spread thy rays and gather them! The light which is thy fairest form, I see it. I am what He is (viz. the person in the sun).",
+     "hi": null
+    },
+    {
+     "id": "17",
+     "speaker": null,
+     "sa": "वायुरनिलममृतमथेदं भस्मान्तँ शरीरम् ।\nॐ क्रतो स्मर कृतँ स्मर क्रतो स्मर कृतँ स्मर",
+     "en": "Breath to air, and to the immortal! Then this my body ends in ashes. Om! Mind, remember! Remember thy deeds! Mind, remember! Remember thy deeds",
+     "hi": null
+    },
+    {
+     "id": "18",
+     "speaker": null,
+     "sa": "अग्ने नय सुपथा राये अस्मान् विश्वानि देव वयुनानि विद्वान् ।\nयुयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नमउक्तिं विधेम",
+     "en": "Agni, lead us on to wealth (beatitude) by a good path, thou, O God, who knowest all things! Keep far from us crooked evil, and we shall offer thee the fullest praise! (Rv. I, 189, 1.)",
+     "hi": null
+    }
+   ],
+   "invocation": "ॐ पूर्णमदः पूर्णमिदं पूर्णात् पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥\nॐ शान्तिः शान्तिः शान्तिः ॥"
+  }
+ ]
+}

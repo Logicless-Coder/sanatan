@@ -5,6 +5,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
@@ -22,9 +23,13 @@ class Prefs(private val context: Context) {
         val mode = stringPreferencesKey("mode")
         val en = booleanPreferencesKey("showEnglish")
         val hi = booleanPreferencesKey("showHindi")
+        val roman = booleanPreferencesKey("showRoman")
         val nums = booleanPreferencesKey("showVerseNumbers")
+        val centered = booleanPreferencesKey("centered")
+        val awake = booleanPreferencesKey("keepScreenOn")
         val lastRead = stringPreferencesKey("lastRead")
         fun progress(id: String) = stringPreferencesKey("progress:$id")
+        fun bookmarks(id: String) = stringSetPreferencesKey("bookmarks:$id")
     }
 
     val settings: Flow<ReaderSettings> = context.dataStore.data.map { p ->
@@ -40,6 +45,9 @@ class Prefs(private val context: Context) {
             showEnglish = p[K.en] ?: d.showEnglish,
             showHindi = p[K.hi] ?: d.showHindi,
             showVerseNumbers = p[K.nums] ?: d.showVerseNumbers,
+            showRoman = p[K.roman] ?: d.showRoman,
+            centered = p[K.centered] ?: d.centered,
+            keepScreenOn = p[K.awake] ?: d.keepScreenOn,
         )
     }
 
@@ -55,6 +63,9 @@ class Prefs(private val context: Context) {
             p[K.en] = s.showEnglish
             p[K.hi] = s.showHindi
             p[K.nums] = s.showVerseNumbers
+            p[K.roman] = s.showRoman
+            p[K.centered] = s.centered
+            p[K.awake] = s.keepScreenOn
         }
     }
 
@@ -71,6 +82,16 @@ class Prefs(private val context: Context) {
         context.dataStore.edit { p ->
             p[K.progress(id)] = "${pr.verseIndex}|${pr.totalVerses}|${pr.verseId}|${pr.updatedAt}"
             p[K.lastRead] = id
+        }
+    }
+
+    /** Ids of the bookmarked verses, e.g. "2.47". */
+    fun bookmarks(id: String): Flow<Set<String>> = context.dataStore.data.map { it[K.bookmarks(id)].orEmpty() }
+
+    suspend fun toggleBookmark(id: String, verseId: String) {
+        context.dataStore.edit { p ->
+            val old = p[K.bookmarks(id)].orEmpty()
+            p[K.bookmarks(id)] = if (verseId in old) old - verseId else old + verseId
         }
     }
 

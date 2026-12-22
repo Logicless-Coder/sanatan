@@ -130,6 +130,18 @@ class ReaderTest {
         set(base.copy(showEnglish = true)); shot("pages-en")
     }
 
+    /** Page mode shows the open chapter before the rest is laid out; a jump beyond it must still arrive. */
+    @Test fun jumpWhilePagesAreLaidOut() {
+        open("Bhagavad Gita", 95, ReaderSettings())
+        rule.onNodeWithContentDescription("Contents and bookmarks").performClick(); settle()
+        rule.onNodeWithText("कर्मयोगः").performScrollTo().performClick(); settle()
+        app.update { it.copy(mode = ReadingMode.Pages) }
+        rule.onNodeWithContentDescription("Verse 3.20").performScrollTo().performClick()
+        settle()
+        waitSaved("bhagavad-gita", "3.20")
+        shot("pages-jump")
+    }
+
     /** A jump from the contents used to replay when the mode changed, throwing the reader back. */
     @Test fun jumpDoesNotReplayOnModeChange() {
         open("Bhagavad Gita", 0, ReaderSettings(mode = ReadingMode.Verse))

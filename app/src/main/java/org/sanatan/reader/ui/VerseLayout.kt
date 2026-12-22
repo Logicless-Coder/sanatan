@@ -33,6 +33,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.withContext
 import org.sanatan.reader.data.Chapter
 import org.sanatan.reader.data.FlatVerse
 import org.sanatan.reader.data.ReaderSettings
@@ -219,9 +220,16 @@ class VerseSetter(private val measurer: TextMeasurer, private val density: Densi
     /**
      * Splits the text into book pages of [heightPx]. Chapters start on a new page. A verse stays with
      * its translation when they fit on one page together; if not, the translation runs on to the next.
+     *
+     * The chapter holding [current] is laid out first and handed to [onChapter], so that a long text
+     * can be read while the rest is measured.
      */
-    suspend fun paginate(verses: List<FlatVerse>, heightPx: Int): List<List<Piece>> = coroutineScope {
-        verses.groupBy { it.chapterIndex }.values.map { ch -> async(Dispatchers.Default) { paginateChapter(ch, heightPx) } }.awaitAll().flatten()
+    suspend fun paginate(verses: List<FlatVerse>, heightPx: Int, current: Int = 0, onChapter: (List<List<Piece>>) -> Unit = {}): List<List<Piece>> = coroutineScope {
+        val chapters = verses.groupBy { it.chapterIndex }
+        val here = verses[current].chapterIndex
+        val first = withContext(Dispatchers.Default) { paginateChapter(chapters.getValue(here), heightPx) }
+        if (chapters.size > 1) onChapter(first)
+        chapters.map { (i, ch) -> async(Dispatchers.Default) { if (i == here) first else paginateChapter(ch, heightPx) } }.awaitAll().flatten()
     }
 
     private fun paginateChapter(verses: List<FlatVerse>, heightPx: Int): List<List<Piece>> {

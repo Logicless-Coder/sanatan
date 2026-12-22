@@ -270,6 +270,9 @@ private fun LazyListState.readingVerse(): Int {
     return (items.firstOrNull { it.offset >= 0 || it.offset + it.size > it.size / 2 } ?: items.last()).index
 }
 
+/** The laid-out pages: at first only those of the open chapter, then the [whole] text. */
+private data class Book(val pages: List<List<Piece>>, val whole: Boolean)
+
 @Composable
 private fun PagesMode(v: View) {
     BoxWithConstraints(Modifier.fillMaxSize().windowInsetsPadding(stableInsets())) {
@@ -277,17 +280,19 @@ private fun PagesMode(v: View) {
         val top = if (v.wide) 32.dp else 68.dp
         val bottom = if (v.wide) 32.dp else 48.dp
         val heightPx = setter.px(maxHeight - top - bottom)
-        // Measuring 700 verses takes a moment, so it runs off the main thread.
-        val computed by produceState<List<List<Piece>>?>(null, v.flat, setter, heightPx) {
-            value = setter.paginate(v.flat, heightPx)
+        // Measuring 700 verses takes a moment, so it runs off the main thread, the open chapter first.
+        val at by rememberUpdatedState(v.current)
+        val book by produceState<Book?>(null, v.flat, setter, heightPx) {
+            value = Book(setter.paginate(v.flat, heightPx, at) { value = Book(it, whole = false) }, whole = true)
         }
-        val pages = computed ?: return@BoxWithConstraints
+        val (pages, whole) = book ?: return@BoxWithConstraints
         key(pages) {
             val firsts = remember(pages) { pages.map { p -> (p.firstOrNull { it is Piece.Body } ?: p.first()).verse } }
-            fun pageOf(verse: Int) = pages.indexOfFirst { p -> p.any { it.verse == verse } }.coerceAtLeast(0)
-            val pager = rememberPagerState(initialPage = remember(pages) { pageOf(v.current) }) { pages.size }
+            // Null for a verse whose chapter isn't laid out yet; the pager is rebuilt there once it is.
+            fun pageOf(verse: Int) = pages.indexOfFirst { p -> p.any { it.verse == verse } }.takeIf { it >= 0 }
+            val pager = rememberPagerState(initialPage = remember(pages) { pageOf(v.current) ?: 0 }) { pages.size }
             // Only a page the reader turned to moves the saved place; re-flowing the text doesn't.
-            PagerEvents(pager, v, ::pageOf) { p -> if (p == pages.lastIndex) v.flat.lastIndex else firsts[p] }
+            PagerEvents(pager, v, ::pageOf) { p -> if (whole && p == pages.lastIndex) v.flat.lastIndex else firsts[p] }
             HorizontalPager(pager, Modifier.fillMaxSize(), beyondViewportPageCount = 1) { p ->
                 Box(Modifier.fillMaxSize()) {
                     Text(v.flat[pages[p].first().verse].chapter.title, style = v.st.folio, maxLines = 1, modifier = Modifier.align(Alignment.TopCenter).padding(top = if (v.wide) 6.dp else 16.dp))
@@ -300,7 +305,7 @@ private fun PagesMode(v: View) {
                             Pieces(pieces, setter, remember(verse, v.touch) { v.touch.on(verse) }, flushTop = i == 0)
                         }
                     }
-                    Text("${p + 1} / ${pages.size}", style = v.st.folio, modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = if (v.wide) 6.dp else 14.dp))
+                    if (whole) Text("${p + 1} / ${pages.size}", style = v.st.folio, modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = if (v.wide) 6.dp else 14.dp))
                 }
             }
         }
@@ -331,11 +336,11 @@ private fun VerseMode(v: View) {
 }
 
 @Composable
-private fun PagerEvents(pager: PagerState, v: View, pageOf: (Int) -> Int, verseOf: (Int) -> Int) {
+private fun PagerEvents(pager: PagerState, v: View, pageOf: (Int) -> Int?, verseOf: (Int) -> Int) {
     LaunchedEffect(pager) {
         v.moves.collectLatest { m ->
             when (m) {
-                is Move.To -> pager.scrollToPage(pageOf(m.verse))
+                is Move.To -> pageOf(m.verse)?.let { pager.scrollToPage(it) }
                 is Move.Turn -> pager.animateScrollToPage((pager.currentPage + m.by).coerceIn(0, pager.pageCount - 1))
             }
         }
